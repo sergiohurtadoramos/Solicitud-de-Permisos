@@ -1,0 +1,33 @@
+{
+  "resultado": "OK",
+  "esperado": "Conservar filas completas, cuentas, auditoría y documento de 100 al aplicar RC1 dos veces",
+  "real": "Todas las firmas previas coinciden salvo la tabla de versiones. Cuenta existente inicia. Copias 70 y 100 restauradas realmente.",
+  "base_aislada": "migrival_migracion_89e16ad8",
+  "firma_previa": {
+    "trabajador": 150,
+    "trabajador_sha256": "59bb65e5ccafe6ea59abbe82042aeecb9a73b497e24047a382321b7c07c5b618",
+    "telefono_trabajador": 300,
+    "telefono_trabajador_sha256": "5b5626bddc8a3442b7217dd29a25b8d30696a970d4d688f832c0595d036b08ff",
+    "tipo_permiso": 7,
+    "tipo_permiso_sha256": "65e4f341d6a30f66816e5455d6e31ca53485f5df8bae8ce6cc8f9f74e336176b",
+    "solicitud_permiso": 901,
+    "solicitud_permiso_sha256": "b972f94ba8c236bf05bc2e5962b4d06c1c09bab73dd6e7103eb6164257dcbdd3",
+    "autorizacion": 926,
+    "autorizacion_sha256": "683f4681968878cadcf845a8903cb9cf8eb6b54487aa60a9c79b055be70919c1",
+    "cuenta": 1,
+    "cuenta_sha256": "87534279316193df6e7e8aeba5b022b4031de512dc251ad775fbac5f4592ed14",
+    "auditoria": 4,
+    "auditoria_sha256": "5cd8706108a463f19b49dd9187423d7029c9780bc408a1fff278d7e856af0c4d",
+    "folio": 1,
+    "folio_sha256": "164eba28213b23642de6cb081bfeb2bdd65b27adce11874d49867936bf76853e",
+    "migracion": 2,
+    "migracion_sha256": "9dff5548340ef6667fbb1096fb7c0905a35cefb60c00af855a69e07568f03270",
+    "limite_adjunto": 1,
+    "limite_adjunto_sha256": "c0dcecfa3fbc7ca39a090127a3814a5e603e14dbb7c9c1d463e53f33a48084e5",
+    "adjunto": 1,
+    "adjunto_sha256": "a129cfa21f4724768cef319b88f240b377e575e73644a79101021d87012e90f5",
+    "adjuntos": 1,
+    "bytes_adjuntos": 1391,
+    "integridad_adjuntos": 0
+  }
+}

@@ -1,0 +1,20 @@
+waiting for server to start.... done
+server started
+01_autenticacion.sql
+02_procedimientos_crud.sql
+03_triggers.sql
+04_reportes.sql
+04b_consultas.sql
+05_permisos_bd.sql
+06_adjuntos_y_seguridad.sql
+07_consultas_actualizadas.sql
+08_reportes_actualizados.sql
+test_14_descarga_y_privilegios (__main__.Ampliadas.test_14_descarga_y_privilegios)
+Descarga autorizada íntegra y rechazo del usuario ajeno. ... ok
+test_21_exportaciones (__main__.Ampliadas.test_21_exportaciones)
+CSV y PDF respetan el ámbito y los filtros de la cuenta. ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.742s
+
+OK

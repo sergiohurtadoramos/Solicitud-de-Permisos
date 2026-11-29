@@ -1,0 +1,19 @@
+waiting for server to start.... done
+server started
+test_01_autenticacion_y_privilegios (__main__.Integracion.test_01_autenticacion_y_privilegios) ... ok
+test_02_trabajador_y_telefonos (__main__.Integracion.test_02_trabajador_y_telefonos) ... ok
+test_03_tipo_crud_y_fk (__main__.Integracion.test_03_tipo_crud_y_fk) ... ok
+test_04_solicitud_crud_y_version (__main__.Integracion.test_04_solicitud_crud_y_version) ... ok
+test_05_aprobacion_simple_y_persistencia (__main__.Integracion.test_05_aprobacion_simple_y_persistencia) ... ok
+test_06_dos_niveles_y_accesos (__main__.Integracion.test_06_dos_niveles_y_accesos) ... ok
+test_07_rechazo_en_ambos_niveles (__main__.Integracion.test_07_rechazo_en_ambos_niveles) ... ok
+test_08_diez_reportes_y_diagnostico (__main__.Integracion.test_08_diez_reportes_y_diagnostico) ... ok
+test_09_folios_concurrentes_y_decision (__main__.Integracion.test_09_folios_concurrentes_y_decision) ... ok
+test_10_validacion_y_rollback (__main__.Integracion.test_10_validacion_y_rollback) ... ok
+test_11_cuentas_y_revocacion (__main__.Integracion.test_11_cuentas_y_revocacion) ... ok
+test_12_triggers_y_auditoria (__main__.Integracion.test_12_triggers_y_auditoria) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.996s
+
+OK

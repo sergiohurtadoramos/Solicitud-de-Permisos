@@ -1,0 +1,4 @@
+{
+  "P0_desactivacion_modificar": "REPRODUCIDO: modificar activo=false aceptado sobre el trabajador de la única Gerencia. Cuentas de Gerencia habilitadas resultantes: 0. Copia aislada migrival_repro_rc1.",
+  "P1_eliminacion_documentos": "REPRODUCIDO: eliminación física rechazada por FK 23503. Solicitud y documento conservados, pero falta un flujo de anulación."
+}

@@ -1,0 +1,84 @@
+waiting for server to start.... done
+server started
+01_autenticacion.sql
+02_procedimientos_crud.sql
+03_triggers.sql
+04_reportes.sql
+04b_consultas.sql
+05_permisos_bd.sql
+06_adjuntos_y_seguridad.sql
+07_consultas_actualizadas.sql
+08_reportes_actualizados.sql
+test_01_autenticacion_y_privilegios (__main__.Integracion.test_01_autenticacion_y_privilegios) ... ok
+test_02_trabajador_y_telefonos (__main__.Integracion.test_02_trabajador_y_telefonos) ... ok
+test_03_tipo_crud_y_fk (__main__.Integracion.test_03_tipo_crud_y_fk) ... ok
+test_04_solicitud_crud_y_version (__main__.Integracion.test_04_solicitud_crud_y_version) ... ok
+test_05_aprobacion_simple_y_persistencia (__main__.Integracion.test_05_aprobacion_simple_y_persistencia) ... ok
+test_06_dos_niveles_y_accesos (__main__.Integracion.test_06_dos_niveles_y_accesos) ... ok
+test_07_rechazo_en_ambos_niveles (__main__.Integracion.test_07_rechazo_en_ambos_niveles) ... ok
+test_08_diez_reportes_y_diagnostico (__main__.Integracion.test_08_diez_reportes_y_diagnostico) ... ok
+test_09_folios_concurrentes_y_decision (__main__.Integracion.test_09_folios_concurrentes_y_decision) ... ok
+test_10_validacion_y_rollback (__main__.Integracion.test_10_validacion_y_rollback) ... ok
+test_11_cuentas_y_revocacion (__main__.Integracion.test_11_cuentas_y_revocacion) ... ok
+test_12_triggers_y_auditoria (__main__.Integracion.test_12_triggers_y_auditoria) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.050s
+
+OK
+test_13_formatos_y_documentos (__main__.Ampliadas.test_13_formatos_y_documentos)
+Los seis formatos válidos se guardan y conservan tamaño y SHA256. ... ok
+test_14_descarga_y_privilegios (__main__.Ampliadas.test_14_descarga_y_privilegios)
+Descarga autorizada íntegra y rechazo del usuario ajeno. ... ok
+test_15_validacion_contenido (__main__.Ampliadas.test_15_validacion_contenido)
+Rechaza extensiones, tipos falsos, rutas, macros y tamaños. ... ok
+test_16_limites_y_eliminacion_logica (__main__.Ampliadas.test_16_limites_y_eliminacion_logica)
+Límites y retiro de documentos de un permiso pendiente. ... ok
+test_17_atomicidad (__main__.Ampliadas.test_17_atomicidad)
+Una carga rechazada revierte la solicitud creada en esa transacción. ... ok
+test_18_busquedas (__main__.Ampliadas.test_18_busquedas)
+Código, DNI, nombre en orden distinto y resultados privados. ... ok
+test_19_documentos_tras_decision (__main__.Ampliadas.test_19_documentos_tras_decision)
+Las autorizaciones bloquean las modificaciones de documentos. ... ok
+test_20_fechas (__main__.Ampliadas.test_20_fechas)
+Fechas tipadas, formato visible y coherencia. ... ok
+test_21_exportaciones (__main__.Ampliadas.test_21_exportaciones)
+CSV y PDF respetan el ámbito y los filtros de la cuenta. ... ok
+test_22_concurrencia_adjuntos (__main__.Ampliadas.test_22_concurrencia_adjuntos)
+Solicitudes paralelas respetan el máximo de archivos. ... ok
+test_23_desconexion (__main__.Ampliadas.test_23_desconexion)
+Una conexión cerrada no puede guardar información parcialmente. ... ok
+test_24_respaldo_y_restauracion (__main__.Ampliadas.test_24_respaldo_y_restauracion)
+Restauración real PostgreSQL y comparación de un documento. ... ok
+test_25_paginacion_mil_solicitudes (__main__.Ampliadas.test_25_paginacion_mil_solicitudes)
+Mil solicitudes reales, páginas sin duplicados y búsqueda parcial. ... ok
+test_26_lote_atomico_modelo (__main__.Ampliadas.test_26_lote_atomico_modelo)
+El exceso de documentos revierte solicitud, documentos y folio. ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 18.785s
+
+OK
+
+Mil solicitudes y paginación: 17.26 s en equipo de prueba local.
+Gerencia abre trabajadores
+Gerencia abre tipos
+Gerencia abre solicitudes
+Gerencia abre autorizaciones
+Gerencia abre reportes
+Gerencia abre cuentas
+Gerencia abre auditoria
+Gerencia abre diagnostico
+CRUD trabajador desde controles y selector remoto
+Calendario bisiesto, mes, limpieza, HH:MM, carga y descarga real de tres adjuntos
+Dimensión Tk 1024x768 escala simulada 1
+Dimensión Tk 1024x768 escala simulada 1.25
+Dimensión Tk 1024x768 escala simulada 1.5
+Dimensión Tk 1366x768 escala simulada 1
+Dimensión Tk 1366x768 escala simulada 1.25
+Dimensión Tk 1366x768 escala simulada 1.5
+Dimensión Tk 1920x1080 escala simulada 1
+Dimensión Tk 1920x1080 escala simulada 1.25
+Dimensión Tk 1920x1080 escala simulada 1.5
+Supervisor decide desde formulario y cierra sesión
+INTERFAZ OK

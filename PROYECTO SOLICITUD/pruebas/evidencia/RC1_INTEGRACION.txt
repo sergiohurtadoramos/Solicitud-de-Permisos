@@ -1,0 +1,100 @@
+waiting for server to start.... done
+server started
+test_01_autenticacion_y_privilegios (__main__.Integracion.test_01_autenticacion_y_privilegios) ... ok
+test_02_trabajador_y_telefonos (__main__.Integracion.test_02_trabajador_y_telefonos) ... ok
+test_03_tipo_crud_y_fk (__main__.Integracion.test_03_tipo_crud_y_fk) ... ok
+test_04_solicitud_crud_y_version (__main__.Integracion.test_04_solicitud_crud_y_version) ... ok
+test_05_aprobacion_simple_y_persistencia (__main__.Integracion.test_05_aprobacion_simple_y_persistencia) ... ok
+test_06_dos_niveles_y_accesos (__main__.Integracion.test_06_dos_niveles_y_accesos) ... ok
+test_07_rechazo_en_ambos_niveles (__main__.Integracion.test_07_rechazo_en_ambos_niveles) ... ok
+test_08_diez_reportes_y_diagnostico (__main__.Integracion.test_08_diez_reportes_y_diagnostico) ... ok
+test_09_folios_concurrentes_y_decision (__main__.Integracion.test_09_folios_concurrentes_y_decision) ... ok
+test_10_validacion_y_rollback (__main__.Integracion.test_10_validacion_y_rollback) ... ok
+test_11_cuentas_y_revocacion (__main__.Integracion.test_11_cuentas_y_revocacion) ... ok
+test_12_triggers_y_auditoria (__main__.Integracion.test_12_triggers_y_auditoria) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.215s
+
+OK
+test_13_formatos_y_documentos (__main__.Ampliadas.test_13_formatos_y_documentos)
+Los seis formatos válidos se guardan y conservan tamaño y SHA256. ... ok
+test_14_descarga_y_privilegios (__main__.Ampliadas.test_14_descarga_y_privilegios)
+Descarga autorizada íntegra y rechazo del usuario ajeno. ... ok
+test_15_validacion_contenido (__main__.Ampliadas.test_15_validacion_contenido)
+Rechaza extensiones, tipos falsos, rutas, macros y tamaños. ... ok
+test_16_limites_y_eliminacion_logica (__main__.Ampliadas.test_16_limites_y_eliminacion_logica)
+Límites y retiro de documentos de un permiso pendiente. ... ok
+test_17_atomicidad (__main__.Ampliadas.test_17_atomicidad)
+Una carga rechazada revierte la solicitud creada en esa transacción. ... ok
+test_18_busquedas (__main__.Ampliadas.test_18_busquedas)
+Código, DNI, nombre en orden distinto y resultados privados. ... ok
+test_19_documentos_tras_decision (__main__.Ampliadas.test_19_documentos_tras_decision)
+Las autorizaciones bloquean las modificaciones de documentos. ... ok
+test_20_fechas (__main__.Ampliadas.test_20_fechas)
+Fechas tipadas, formato visible y coherencia. ... ok
+test_21_exportaciones (__main__.Ampliadas.test_21_exportaciones)
+CSV y PDF respetan el ámbito y los filtros de la cuenta. ... ok
+test_22_concurrencia_adjuntos (__main__.Ampliadas.test_22_concurrencia_adjuntos)
+Solicitudes paralelas respetan el máximo de archivos. ... ok
+test_23_desconexion (__main__.Ampliadas.test_23_desconexion)
+Una conexión cerrada no puede guardar información parcialmente. ... ok
+test_24_respaldo_y_restauracion (__main__.Ampliadas.test_24_respaldo_y_restauracion)
+Restauración real PostgreSQL y comparación de un documento. ... ok
+test_25_paginacion_mil_solicitudes (__main__.Ampliadas.test_25_paginacion_mil_solicitudes)
+Mil solicitudes reales, páginas sin duplicados y búsqueda parcial. ... ok
+test_26_lote_atomico_modelo (__main__.Ampliadas.test_26_lote_atomico_modelo)
+El exceso de documentos revierte solicitud, documentos y folio. ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 26.762s
+
+OK
+
+Mil solicitudes y paginación: 23.53 s en equipo de prueba local.
+test_27_desactivar_por_modificar (__main__.RC1.test_27_desactivar_por_modificar)
+Modificar activo=false y UPDATE directo no deshabilitan una cuenta activa. ... ok
+test_28_ultima_gerencia (__main__.RC1.test_28_ultima_gerencia)
+La última Gerencia no pierde acceso por desactivación ni cambio de rol. ... ok
+test_29_altas_y_supervision (__main__.RC1.test_29_altas_y_supervision)
+Alta inactiva respetada y supervisor sin acceso no se asigna por error. ... ok
+test_30_anulacion_preserva_documentos (__main__.RC1.test_30_anulacion_preserva_documentos)
+Anular conserva código, titular, estado, motivo, autor, fecha y BYTEA. ... ok
+test_31_anulacion_y_autorizacion_indebidas (__main__.RC1.test_31_anulacion_y_autorizacion_indebidas)
+Sin motivo, versión incorrecta, repetición y acceso ajeno se rechazan. ... ok
+test_32_carrera_anular_decidir (__main__.RC1.test_32_carrera_anular_decidir)
+Una carrera entre anulación y decisión produce un solo resultado válido. ... ok
+test_33_revocacion_serializada (__main__.RC1.test_33_revocacion_serializada)
+La revocación espera una operación autorizada y bloquea la siguiente. ... ok
+test_34_dos_administradores_concurrentes (__main__.RC1.test_34_dos_administradores_concurrentes)
+Dos bajas simultáneas conservan exactamente una Gerencia habilitada. ... ok
+test_35_busquedas_con_tildes (__main__.RC1.test_35_busquedas_con_tildes)
+Código, DNI y nombres parciales coinciden sin tildes ni orden obligatorio. ... ok
+test_36_permisos_y_rol_simulado (__main__.RC1.test_36_permisos_y_rol_simulado)
+Llamadas directas y una variable de rol falsificada no elevan privilegios. ... ok
+test_37_archivos_malformados_y_permisos (__main__.RC1.test_37_archivos_malformados_y_permisos)
+PDF activo, DOC dañado y ZIP con entidades se rechazan sin guardar. ... ok
+test_38_exportaciones_diez_reportes (__main__.RC1.test_38_exportaciones_diez_reportes)
+CSV y PDF de los diez reportes conservan filtros y escapan contenido. ... ok
+test_39_recuperacion_completa_y_copia_corrupta (__main__.RC1.test_39_recuperacion_completa_y_copia_corrupta)
+La recuperación verifica cuentas auditoría anulaciones y documentos retirados. ... ok
+test_40_tiempo_y_error_controlados (__main__.RC1.test_40_tiempo_y_error_controlados)
+Tiempo configurable y fallo nativo controlado sin publicar credenciales. ... ok
+test_41_tls_real (__main__.RC1.test_41_tls_real)
+TLS real acepta CA y nombre válidos, rechaza otra CA y nombre erróneo. ... ok
+test_42_tls_configuracion_remota (__main__.RC1.test_42_tls_configuracion_remota)
+Se impide prefer remoto y no se omiten certificados inexistentes. ... ok
+test_43_desconexion_real_con_rollback (__main__.RC1.test_43_desconexion_real_con_rollback)
+Terminar el backend antes del commit revierte solicitud, adjunto y folio. ... ok
+test_44_reintento_despues_de_commit (__main__.RC1.test_44_reintento_despues_de_commit)
+Una nueva sesión observa el commit y no permite repetir su decisión. ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 9.176s
+
+OK
+Aplicando 09_rc1_integridad_anulaciones.sql
+Migración aplicada en una transacción. Las filas existentes se conservaron.
+Aplicando 09_rc1_integridad_anulaciones.sql
+Migración aplicada en una transacción. Las filas existentes se conservaron.
+{"resultado": "OK", "esperado": "Conservar filas completas, cuentas, auditoría y documento de 100 al aplicar RC1 dos veces", "real": "Todas las firmas previas coinciden salvo la tabla de versiones. Cuenta existente inicia. Copias 70 y 100 restauradas realmente.", "base_aislada": "migrival_migracion_89e16ad8", "firma_previa": {"trabajador": 150, "trabajador_sha256": "59bb65e5ccafe6ea59abbe82042aeecb9a73b497e24047a382321b7c07c5b618", "telefono_trabajador": 300, "telefono_trabajador_sha256": "5b5626bddc8a3442b7217dd29a25b8d30696a970d4d688f832c0595d036b08ff", "tipo_permiso": 7, "tipo_permiso_sha256": "65e4f341d6a30f66816e5455d6e31ca53485f5df8bae8ce6cc8f9f74e336176b", "solicitud_permiso": 901, "solicitud_permiso_sha256": "b972f94ba8c236bf05bc2e5962b4d06c1c09bab73dd6e7103eb6164257dcbdd3", "autorizacion": 926, "autorizacion_sha256": "683f4681968878cadcf845a8903cb9cf8eb6b54487aa60a9c79b055be70919c1", "cuenta": 1, "cuenta_sha256": "87534279316193df6e7e8aeba5b022b4031de512dc251ad775fbac5f4592ed14", "auditoria": 4, "auditoria_sha256": "5cd8706108a463f19b49dd9187423d7029c9780bc408a1fff278d7e856af0c4d", "folio": 1, "folio_sha256": "164eba28213b23642de6cb081bfeb2bdd65b27adce11874d49867936bf76853e", "migracion": 2, "migracion_sha256": "9dff5548340ef6667fbb1096fb7c0905a35cefb60c00af855a69e07568f03270", "limite_adjunto": 1, "limite_adjunto_sha256": "c0dcecfa3fbc7ca39a090127a3814a5e603e14dbb7c9c1d463e53f33a48084e5", "adjunto": 1, "adjunto_sha256": "a129cfa21f4724768cef319b88f240b377e575e73644a79101021d87012e90f5", "adjuntos": 1, "bytes_adjuntos": 1391, "integridad_adjuntos": 0}}

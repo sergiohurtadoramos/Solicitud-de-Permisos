@@ -1,0 +1,9 @@
+waiting for server to start.... done
+server started
+test_41_tls_real (__main__.RC1.test_41_tls_real)
+TLS real acepta CA y nombre válidos, rechaza otra CA y nombre erróneo. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.791s
+
+OK

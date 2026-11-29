@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-11-21",
+  "resultado": "OK",
+  "alcance": "Comprobación estática final; no sustituye ensayos reales registrados",
+  "python_ast": {
+    "archivos": 26,
+    "resultado": "OK"
+  },
+  "reportes_join_explicito": {
+    "sp_reporte_01": false,
+    "sp_reporte_02": true,
+    "sp_reporte_03": true,
+    "sp_reporte_04": true,
+    "sp_reporte_05": false,
+    "sp_reporte_06": true,
+    "sp_reporte_07": true,
+    "sp_reporte_08": false,
+    "sp_reporte_09": false,
+    "sp_reporte_10": true
+  },
+  "paginas_pdf": {
+    "Manual_Usuario": 11,
+    "Manual_Tecnico_Instalacion": 11,
+    "Memoria_Descriptiva": 5
+  },
+  "docx_crc": "OK",
+  "paginas_revisadas_visualmente": 27,
+  "dependencias_lock_windows": 17,
+  "secretos_admin_y_claves_privadas": "No detectados en archivos entregables",
+  "pruebas_postgresql": 44,
+  "otros_ensayos": [
+    "Tkinter real Linux",
+    "Migración y reaplicación con firma completa",
+    "TLS nativo y aplicación",
+    "Roles y recuperación en otro cluster"
+  ],
+  "windows_real": "PENDIENTE: no se incluye ejecutable validado",
+  "base_usuario": "No se modificó Migrival_new"
+}

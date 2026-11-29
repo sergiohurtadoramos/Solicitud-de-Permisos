@@ -1,0 +1,19 @@
+{
+  "resultado": "OK",
+  "base_aislada": "migrival_migracion_9379a1a5",
+  "pruebas": [
+    "respaldo anterior a la tabla de adjuntos",
+    "restauración real del respaldo del 70 %",
+    "igualdad de todas las filas de las cinco tablas originales y cuentas",
+    "reaplicación 06 07 08 idempotente",
+    "inicio con cuenta existente después de actualizar"
+  ],
+  "filas_previas": {
+    "trabajador": 150,
+    "telefono_trabajador": 300,
+    "tipo_permiso": 7,
+    "solicitud_permiso": 900,
+    "autorizacion": 926,
+    "cuentas": 1
+  }
+}

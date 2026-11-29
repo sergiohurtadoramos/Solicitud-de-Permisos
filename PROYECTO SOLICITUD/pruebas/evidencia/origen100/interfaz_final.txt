@@ -1,0 +1,32 @@
+waiting for server to start.... done
+server started
+01_autenticacion.sql
+02_procedimientos_crud.sql
+03_triggers.sql
+04_reportes.sql
+04b_consultas.sql
+05_permisos_bd.sql
+06_adjuntos_y_seguridad.sql
+07_consultas_actualizadas.sql
+08_reportes_actualizados.sql
+Gerencia abre trabajadores
+Gerencia abre tipos
+Gerencia abre solicitudes
+Gerencia abre autorizaciones
+Gerencia abre reportes
+Gerencia abre cuentas
+Gerencia abre auditoria
+Gerencia abre diagnostico
+CRUD trabajador desde controles y selector remoto
+Calendario bisiesto, mes, limpieza, HH:MM, carga y descarga real de tres adjuntos
+Dimensión Tk 1024x768 escala simulada 1
+Dimensión Tk 1024x768 escala simulada 1.25
+Dimensión Tk 1024x768 escala simulada 1.5
+Dimensión Tk 1366x768 escala simulada 1
+Dimensión Tk 1366x768 escala simulada 1.25
+Dimensión Tk 1366x768 escala simulada 1.5
+Dimensión Tk 1920x1080 escala simulada 1
+Dimensión Tk 1920x1080 escala simulada 1.25
+Dimensión Tk 1920x1080 escala simulada 1.5
+Supervisor decide desde formulario y cierra sesión
+INTERFAZ OK

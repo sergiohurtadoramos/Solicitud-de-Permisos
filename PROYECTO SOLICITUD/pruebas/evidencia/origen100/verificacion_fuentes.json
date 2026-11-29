@@ -1,0 +1,21 @@
+{
+  "resultado": "OK",
+  "procedimientos_reportes": 10,
+  "con_join_explicito": [
+    "sp_reporte_02",
+    "sp_reporte_03",
+    "sp_reporte_04",
+    "sp_reporte_06",
+    "sp_reporte_07",
+    "sp_reporte_10"
+  ],
+  "todos_usan_vista_con_join": true,
+  "python_analizados": 23,
+  "EXE_Windows_validado": false,
+  "piloto_empresarial": "pendiente",
+  "documentos_paginas": {
+    "Manual_Usuario": 10,
+    "Manual_Tecnico_Instalacion": 8,
+    "Memoria_Descriptiva": 4
+  }
+}
